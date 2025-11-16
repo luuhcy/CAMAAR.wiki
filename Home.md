@@ -81,3 +81,23 @@ A partir das 13 histórias e cenários BDD, estas são as funcionalidades planej
 - **RN17** — Envio do formulário exige preenchimento obrigatório de todos os campos.
 
 ---
+
+## Pontuação das Histórias de Usuário (Velocity)
+
+| História | Descrição | Pontos |
+|---------|-----------|--------|
+| 1 | Edição e delegação de templates | 5 |
+| 2 | Visualização dos templates criados | 3 |
+| 3 | Visualização de resultados dos formulários | 5 |
+| 4 | Visualização de formulários pendentes | 3 |
+| 5 | Atualizar base de dados do SIGAA (CSV) | 8 |
+| 6 | Sistema de definição de senha | 5 |
+| 7 | Sistema de Login | 3 |
+| 8 | Criar formulário baseado em template | 5 |
+| 9 | Criar template de formulário | 5 |
+| 10 | Gerar relatório CSV | 8 |
+| 11 | Cadastrar usuários via CSV | 5 |
+| 12 | Responder formulário | 3 |
+| 13 | Importar dados do SIGAA (JSON) | 8 |
+
+**Total de Pontos da Sprint:** **71 pontos**
