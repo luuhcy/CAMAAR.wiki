@@ -28,7 +28,7 @@ As principais funcionalidades envolvem:
 ---
 ## Política de Branching
 
-A equipe utiliza a política Git Flow, com os seguintes ramos principais:
+É utilizado a política Git Flow, com os seguintes ramos principais:
 
 * main – versão estável
 * develop – integrações da sprint
