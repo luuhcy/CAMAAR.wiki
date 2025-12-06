@@ -50,7 +50,7 @@ A partir das 13 histórias e cenários BDD, estas são as funcionalidades planej
 | 4 | Visualizar formulários pendentes | Marco |
 | 5 | Atualizar base de dados (SIGAA CSV) | Marco, Delma, Erick e Luciana |
 | 6 | Definir senha | Luciana |
-| 7 | Login do usuário | Delma |
+| 7 | Login do usuário | Luciana |
 | 8 | Criar formulário baseado em template | Marco |
 | 9 | Criar template | Erick |
 | 10 | Gerar relatório em CSV | Luciana |
