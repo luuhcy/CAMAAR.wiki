@@ -44,18 +44,18 @@ A partir das 13 histórias e cenários BDD, estas são as funcionalidades planej
 
 | Nº | Funcionalidade | Responsável |
 |----|----------------|-------------|
-| 1 | Editar e excluir templates | Erick |
-| 2 | Visualizar templates | Erick |
-| 3 | Visualizar resultados dos formulários | Delma |
+| 1 | Editar e excluir templates | Marco |
+| 2 | Visualizar templates | Luciana |
+| 3 | Visualizar resultados dos formulários | Marco |
 | 4 | Visualizar formulários pendentes | Marco |
-| 5 | Atualizar base de dados (SIGAA CSV) | Marco, Delma, Erick e Luciana |
+| 5 | Atualizar base de dados (SIGAA CSV) | Luciana |
 | 6 | Definir senha | Luciana |
 | 7 | Login do usuário | Luciana |
 | 8 | Criar formulário baseado em template | Marco |
-| 9 | Criar template | Erick |
-| 10 | Gerar relatório em CSV | Luciana |
+| 9 | Criar template | Luciana |
+| 10 | Gerar relatório do ADM| Marcus|
 | 11 | Cadastrar usuários via CSV | Luciana |
-| 12 | Responder formulário | Delma |
+| 12 | Responder formulário | Marcus |
 | 13 | Importar dados do SIGAA (JSON) | Luciana |
 
 ---
