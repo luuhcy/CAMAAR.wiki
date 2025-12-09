@@ -54,9 +54,9 @@ A partir das 13 histórias e cenários BDD, estas são as funcionalidades planej
 | 8 | Criar formulário baseado em template | Marco |
 | 9 | Criar template | Luciana |
 | 10 | Gerar relatório do ADM| Marcus|
-| 11 | Cadastrar usuários via CSV | Luciana |
-| 12 | Responder formulário | Marcus |
-| 13 | Importar dados do SIGAA (JSON) | Luciana | Marcus
+| 11 | Cadastrar usuários via CSV | Luciana/Marcus|
+| 12 | Responder formulário | Marco/Delma |
+| 13 | Importar dados do SIGAA (JSON) | Luciana/ Marcus |
 
 ---
 
