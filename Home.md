@@ -3,9 +3,9 @@
 ## Integrantes do Grupo
 
 * Delma Nogueira de Jesus – 222035705
-* Marcus Vinícius Ramalho de Sousa – 170109852
-* Marco Aurélio Gonçalves Fonseca – 221021509
 * Luciana Alves Pereira – 231003489
+* Marco Aurélio Gonçalves Fonseca – 221021509
+* Marcus Vinícius Ramalho de Sousa – 170109852
 ---
 
 ## Escopo do Projeto
