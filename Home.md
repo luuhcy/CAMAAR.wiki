@@ -24,7 +24,7 @@ As principais funcionalidades envolvem:
 
 * **Product Owner (PO):** Delma
 * **Scrum Master (SM):** Luciana
-* **Developers:** Marco e Erick
+* **Developers:** Marcussssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss e Erick
 ---
 ## Política de Branching
 
