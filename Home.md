@@ -56,7 +56,7 @@ A partir das 13 histórias e cenários BDD, estas são as funcionalidades planej
 | 10 | Gerar relatório do ADM| Marcus|
 | 11 | Cadastrar usuários via CSV | Luciana |
 | 12 | Responder formulário | Marcus |
-| 13 | Importar dados do SIGAA (JSON) | Luciana |
+| 13 | Importar dados do SIGAA (JSON) | Luciana | Marcus
 
 ---
 
