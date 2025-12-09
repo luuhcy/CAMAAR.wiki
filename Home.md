@@ -3,7 +3,7 @@
 ## Integrantes do Grupo
 
 * Delma Nogueira de Jesus – 222035705
-* Erick dos Santos Araujo – 222031116
+* Marcus Vinícius Ramalho de Sousa – 170109852
 * Marco Aurélio Gonçalves Fonseca – 221021509
 * Luciana Alves Pereira – 231003489
 ---
