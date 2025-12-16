@@ -54,6 +54,27 @@ Com base no relatório gerado pelo SimpleCov, todos os controllers e models impl
 Os testes automatizados foram implementados garantindo a cobertura de cenários positivos (Happy Path), representando o fluxo esperado de execução do sistema, e cenários negativos (Sad Path), contemplando situações de erro, entradas inválidas ou falhas de validação. As features do Cucumber fornecidas inicialmente não foram alteradas, assegurando que as funcionalidades continuassem operando corretamente após as refatorações realizadas.
 
 ---
-
 ## Documentação do Código — RDoc
-A documentação do código foi desenvolvida utilizando a ferramenta RDoc, com foco nas camadas de lógica de negócios e controle da aplicação. Especificamente, todos os métodos implementados nos Controllers e Models foram detalhados, contendo uma descrição clara de suas responsabilidades, parâmetros de entrada, tipos de retorno e eventuais efeitos colaterais, como alterações no banco de dados ou redirecionamentos de fluxo. Essa padronização é fundamental para facilitar o entendimento da arquitetura, bem como a manutenção e evolução futura do sistema.
+
+### Ferramenta
+- RDoc  
+- https://github.com/ruby/rdoc
+
+### Utilização
+A documentação do código foi desenvolvida utilizando a ferramenta RDoc, conforme solicitado na Sprint 3. A gem foi adicionada ao projeto e utilizada para documentar os métodos implementados nas camadas de Controllers e Models.
+
+### Documentação dos métodos
+Todos os métodos criados foram documentados seguindo o padrão indicado pela ferramenta, contendo:
+
+- Uma breve descrição da responsabilidade do método  
+- Os parâmetros de entrada, quando existentes  
+- O valor de retorno do método, incluindo variações quando aplicável  
+- Possíveis efeitos colaterais, como alterações no banco de dados ou redirecionamentos de fluxo  
+
+Essa padronização foi aplicada principalmente nas partes do código relacionadas à lógica de negócios e controle da aplicação.
+
+### Execução
+Após a inclusão dos comentários no padrão RDoc, a documentação foi gerada conforme a documentação oficial da ferramenta, permitindo a análise do conteúdo documentado.
+
+### Conclusão
+A utilização do RDoc contribuiu para melhorar a legibilidade e o entendimento do código, facilitando sua manutenção e evolução, conforme o foco da Sprint 3 em refatoração e documentação.
