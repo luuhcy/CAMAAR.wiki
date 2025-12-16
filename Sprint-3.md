@@ -50,8 +50,23 @@ Com base no relatório gerado pelo SimpleCov, todos os controllers e models impl
 
 ---
 
-## Testes de Happy Path e Sad Path
-Os testes automatizados foram implementados garantindo a cobertura de cenários positivos (Happy Path), representando o fluxo esperado de execução do sistema, e cenários negativos (Sad Path), contemplando situações de erro, entradas inválidas ou falhas de validação. As features do Cucumber fornecidas inicialmente não foram alteradas, assegurando que as funcionalidades continuassem operando corretamente após as refatorações realizadas.
+## Happy Path e Sad Path
+
+### Abordagem
+Os testes automatizados foram implementados cobrindo cenários de sucesso (Happy Path) e cenários de erro (Sad Path), garantindo a validação do comportamento esperado e de situações inválidas ou excepcionais.
+
+### Happy Path
+- Fluxo normal de execução das funcionalidades  
+- Entradas válidas  
+- Resultados esperados pelo sistema  
+
+### Sad Path
+- Entradas inválidas  
+- Falhas de validação  
+- Situações de erro previstas  
+
+### Observações
+As features do Cucumber fornecidas inicialmente não foram alteradas, garantindo que as funcionalidades continuassem operando corretamente após as refatorações realizadas durante a Sprint 3.
 
 ---
 ## Documentação do Código — RDoc
