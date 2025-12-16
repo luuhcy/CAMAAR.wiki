@@ -29,7 +29,24 @@ O código foi escrito buscando manter a complexidade dos métodos abaixo do limi
 ---
 
 ## Cobertura de Testes — RSpec e SimpleCov
-Para análise da cobertura de testes, foi utilizada a ferramenta SimpleCov em conjunto com o RSpec. Após a configuração da ferramenta, os testes foram executados e o relatório de cobertura foi gerado automaticamente. A análise dos resultados demonstrou que todos os controllers e models implementados pelo grupo atingiram cobertura superior a 90%, atendendo integralmente ao critério estabelecido.
+
+### Ferramenta
+- RSpec  
+- SimpleCov  
+- https://github.com/colszowka/simplecov
+
+### Configuração
+A ferramenta SimpleCov foi configurada em conjunto com o RSpec, permitindo a geração automática do relatório de cobertura sempre que os testes são executados.
+
+### Execução
+Os testes foram executados utilizando o comando `bundle exec rspec`. Ao final da execução, o SimpleCov gerou automaticamente o relatório de cobertura na pasta `coverage` do projeto.
+
+### Resultados
+A execução dos testes resultou em 485 exemplos executados, sem falhas. O relatório de cobertura indicou uma cobertura total de **95,4%**, valor acima do mínimo exigido no projeto.
+
+### Conclusão
+Com base no relatório gerado pelo SimpleCov, todos os controllers e models implementados atingiram cobertura superior a 90%, atendendo ao critério estabelecido para cobertura de testes.
+
 
 ---
 
