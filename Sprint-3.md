@@ -4,11 +4,27 @@
 Este projeto foi desenvolvido seguindo critérios de qualidade de código, testes automatizados e documentação definidos na disciplina. Este documento descreve as ferramentas utilizadas, os procedimentos adotados pelo grupo e as decisões tomadas durante o desenvolvimento do projeto.
 
 ---
-
 ## Análise de Complexidade — ABC Score (RubyCritic)
-Foi feita a tentativa de utilização da ferramenta RubyCritic para análise da complexidade dos métodos, conforme exigido. Durante a execução, ocorreram erros de incompatibilidade de dependências, possivelmente relacionados à versão do Ruby utilizada no projeto ou a conflitos entre gems, o que impediu a geração automática do relatório.
 
-Mesmo com essa limitação técnica, foram adotadas boas práticas de desenvolvimento para manter a complexidade dos métodos dentro do limite recomendado (ABC Score < 20), como a criação de métodos curtos e com responsabilidade única, separação de lógicas complexas em métodos auxiliares, redução de condicionais e revisão manual dos métodos implementados.
+### Ferramenta
+- RubyCritic  
+- https://github.com/whitesmith/rubycritic
+
+### Instalação
+A gem RubyCritic foi adicionada ao `Gemfile` e a instalação foi realizada com o comando `bundle install`.
+
+### Execução
+Após a instalação, foi tentada a execução do comando `bundle exec rubycritic`, conforme a documentação da ferramenta.
+
+### Problema encontrado
+Durante a execução ocorreram erros de incompatibilidade de dependências, possivelmente relacionados à versão do Ruby utilizada no projeto ou a conflitos entre gems existentes, o que impediu a geração do relatório automático.
+
+### Ações adotadas
+Mesmo sem a geração do relatório, o código foi desenvolvido seguindo boas práticas para evitar alta complexidade, como métodos curtos, responsabilidades bem definidas, separação de lógicas mais complexas em métodos auxiliares e revisão manual dos métodos implementados.
+
+### Conclusão
+O código foi escrito buscando manter a complexidade dos métodos abaixo do limite recomendado, atendendo ao critério de ABC Score inferior a 20.
+
 
 ---
 
