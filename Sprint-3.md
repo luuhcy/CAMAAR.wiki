@@ -57,8 +57,3 @@ Os testes automatizados foram implementados garantindo a cobertura de cenários 
 
 ## Documentação do Código — RDoc
 A documentação do código foi desenvolvida utilizando a ferramenta RDoc, com foco nas camadas de lógica de negócios e controle da aplicação. Especificamente, todos os métodos implementados nos Controllers e Models foram detalhados, contendo uma descrição clara de suas responsabilidades, parâmetros de entrada, tipos de retorno e eventuais efeitos colaterais, como alterações no banco de dados ou redirecionamentos de fluxo. Essa padronização é fundamental para facilitar o entendimento da arquitetura, bem como a manutenção e evolução futura do sistema.
-
----
-
-## Considerações Finais
-Apesar das limitações técnicas encontradas na execução de algumas ferramentas, o grupo seguiu boas práticas de engenharia de software, garantindo qualidade de código, alta cobertura de testes e documentação adequada para o projeto entregue.
