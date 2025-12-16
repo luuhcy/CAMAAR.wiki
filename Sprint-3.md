@@ -6,9 +6,9 @@ Este projeto foi desenvolvido seguindo critérios de qualidade de código, teste
 ---
 
 ## Análise de Complexidade — ABC Score (RubyCritic)
-Foi realizada a tentativa de utilização da ferramenta RubyCritic para análise de complexidade dos métodos, conforme exigido. Durante a tentativa de execução, ocorreram erros de incompatibilidade de dependências, possivelmente relacionados à versão do Ruby utilizada no projeto ou a conflitos entre gems existentes, o que impediu a geração automática do relatório.
+Foi feita a tentativa de utilização da ferramenta RubyCritic para análise da complexidade dos métodos, conforme exigido. Durante a execução, ocorreram erros de incompatibilidade de dependências, possivelmente relacionados à versão do Ruby utilizada no projeto ou a conflitos entre gems, o que impediu a geração automática do relatório.
 
-Mesmo com essa limitação técnica, o grupo adotou boas práticas de desenvolvimento para manter a complexidade dos métodos dentro do limite recomendado (ABC Score < 20), tais como: criação de métodos curtos e com responsabilidade única, separação de lógicas complexas em métodos auxiliares, redução de condicionais e revisão manual dos métodos implementados.
+Mesmo com essa limitação técnica, foram adotadas boas práticas de desenvolvimento para manter a complexidade dos métodos dentro do limite recomendado (ABC Score < 20), como a criação de métodos curtos e com responsabilidade única, separação de lógicas complexas em métodos auxiliares, redução de condicionais e revisão manual dos métodos implementados.
 
 ---
 
