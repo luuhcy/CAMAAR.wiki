@@ -1,4 +1,4 @@
-#Qualidade de Código, Testes e Documentação
+###Qualidade de Código, Testes e Documentação
 
 ## Visão Geral
 Este projeto foi desenvolvido seguindo critérios de qualidade de código, testes automatizados e documentação definidos na disciplina. Este documento descreve as ferramentas utilizadas, os procedimentos adotados pelo grupo e as decisões tomadas durante o desenvolvimento do projeto.
